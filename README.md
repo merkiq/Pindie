@@ -1,29 +1,31 @@
 # Pindie
 
-Каталог инди-игр на Unity: игры можно запускать прямо на сайте и голосовать за понравившиеся. Учебный проект Яндекс Практикума.
+A catalogue of Unity indie games: play them right on the site and vote for the ones you like. A study project from Yandex Practicum.
 
-![Раздел «Популярные»](docs/screenshot.jpg)
+![The "Popular" section](docs/screenshot.jpg)
 
-## Возможности
+## Features
 
-- Подборки игр по категориям: новинки, популярные, шутеры, раннеры, пиксельные, TDS
-- Страница игры со встроенной игрой
-- Авторизация по JWT и голосование
-- Слайдер игр на главной
+- Game collections by category: new, popular, shooters, runners, pixel, TDS
+- Game page with the game embedded
+- JWT sign-in and voting
+- Game slider on the home page
 
-## Технологии
+The interface is in Russian.
+
+## Tech
 
 Next.js 14, React 18, Zustand, Swiper, CSS Modules.
-Бэкенд — [Pindie-Server](https://github.com/merkiq/Pindie-Server) (Express + MongoDB).
+Backend: [Pindie-Server](https://github.com/merkiq/Pindie-Server) (Express + MongoDB).
 
-## Запуск
+## Run
 
-1. Запустите [Pindie-Server](https://github.com/merkiq/Pindie-Server) на порту 3001.
-2. Затем:
+1. Start [Pindie-Server](https://github.com/merkiq/Pindie-Server) on port 3001.
+2. Then:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Откройте http://localhost:3000. Другой адрес API задаётся переменной `NEXT_PUBLIC_API_URL`.
+Open http://localhost:3000. To use another API address, set `NEXT_PUBLIC_API_URL`.
