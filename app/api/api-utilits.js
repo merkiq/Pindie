@@ -57,7 +57,6 @@ export const getNormalizedGamesDataByCategory = async (url, category) => {
 
 export const getNormalizedGameDataById = async (url, id) => {
 	const data = await getData(`${url}/${id}`)
-	console.log(data)
 	return isResponseOk(data) ? normalizeDataObject(data) : data
 }
 

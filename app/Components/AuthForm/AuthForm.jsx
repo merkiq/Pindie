@@ -15,7 +15,6 @@ export const AuthForm = (props) => {
 		const newAuthData = authData
 		newAuthData[e.target.name] = e.target.value
 		setAuthData(newAuthData)
-		console.log(authData)
 	}
 
 	const handleSubmit = async e => {
@@ -24,10 +23,8 @@ export const AuthForm = (props) => {
 		if (isResponseOk(userData)) {
 			authContext.login({ ...userData, id: userData._id }, userData.jwt)
 			setMessage({ status: 'success', text: 'Вы авторизовались!' })
-			console.log(message)
 		} else {
 			setMessage({ status: 'error', text: 'Неверные почта или пароль' })
-			console.log(message)
 		}
 	}
 	useEffect(() => {

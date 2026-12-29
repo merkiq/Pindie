@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { removeJWT, setJWT, getJWT, getMe } from "../api/api-utilits";
+import { removeJWT, setJWT, getJWT, getMe, isResponseOk } from "../api/api-utilits";
 import { endpoints } from "../api/config";
 
 
@@ -19,7 +19,7 @@ export const useStore = create(set => ({
 		const jwt = getJWT()
 		if (jwt) {
 			const user = await getMe(endpoints.me, jwt)
-			if (user) {
+			if (isResponseOk(user)) {
 				/* Сохраняем полученные данные и токен */
 				set({ isAuth: true, user: {...user, id: user._id}, token: jwt })
 				setJWT(jwt)
